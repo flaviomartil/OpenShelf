@@ -248,7 +248,7 @@ Developers who need a temporary public address for a service running on their ow
 
 ### Description
 
-bat is a cat(1) clone with wings: syntax highlighting and Git integration. It is intended as a direct replacement for cat, displaying file contents with beautiful syntax highlighting and seamless Git diff awareness.
+bat is a cat(1) clone with wings: syntax highlighting and Git integration. It is Apache-2.0-licensed and serves as a direct replacement for cat, displaying file contents with beautiful syntax highlighting and seamless Git diff awareness.
 
 ### Key Features
 
