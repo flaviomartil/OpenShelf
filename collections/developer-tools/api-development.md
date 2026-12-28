@@ -56,7 +56,7 @@ HTTPie is an HTTP client with commands and responses that are easier to read tha
 
 ### Best For
 
-Developers who call APIs from the terminal and want the request to stay readable in shell history.
+Use it when you want to send a JSON request from the terminal and read a colored, formatted response, without building the call from curl flags.
 
 ### Last Verified
 
